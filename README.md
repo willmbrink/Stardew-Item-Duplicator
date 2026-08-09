@@ -10,7 +10,7 @@ The mod is intended to provide a convenient and flexible way for players to repr
 
 The main goal of this mod is to create an item duplication machine that can accept any item available in the game and produce a duplicate of it.
 
-The machine should support a broad range of item types, including resources, crafted items, consumables, tools, and other valid in-game items, subject to the technical limitations and balance rules defined during development.
+As this is a private test mod and will not be published, the machine should support **any item in the game**, including resources, crafted items, consumables, tools, special items, quest items, and items added by other mods, subject only to technical limitations.
 
 ## Item Duplicator Machine
 
@@ -22,13 +22,23 @@ The machine's intended behavior is:
 2. The machine processes the item for a defined amount of time.
 3. The machine produces a duplicate of the input item.
 
+The interaction will work similarly to a **Furnace**: the player inserts an item, waits for the processing period to finish, and then interacts with the machine again to collect the duplicated item.
+
+The machine will not add extra audio or visual effects beyond the standard behavior used by similar machines in the game.
+
 Additional rules, processing times, limitations, and possible costs will be defined as the mod design progresses.
 
 ## Recipe
 
-The crafting recipe for the Item Duplicator has not been defined yet.
+The Item Duplicator will be unlocked at **Mining level 3**.
 
-The recipe will be designed later, taking into account:
+Its crafting recipe will require:
+
+- 1 Gold Bar
+- 3 Iron Bars
+- 1 Dwarf Gadget
+
+This recipe is designed to reflect the machine's advanced duplication capability while remaining attainable during progression. Future balancing may adjust the recipe if necessary, taking into account:
 
 - The progression level at which the machine should become available.
 - The materials required to build it.
@@ -49,11 +59,6 @@ The following details still need to be defined:
 
 - The Item Duplicator's crafting recipe.
 - Processing time.
-- Whether every item can be duplicated without restrictions.
 - Possible input quantity limits.
-- Whether special items, tools, or quest items require unique rules.
-- Visual and audio effects.
-- The user interface and interaction method.
-- Compatibility with other mods that add custom items.
 
 This document describes the initial concept and will be updated as the design becomes more specific.
